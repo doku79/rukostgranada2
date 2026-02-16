@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Granada Student House 2 | Investasi Rukost Premium IPB</title>
+    <meta name="description" content="Miliki Rukost 7 Kamar di lingkungan kampus IPB Dramaga Bogor. Siap terima cuan tiap bulan dengan pengelolaan profesional.">
+    <meta property="og:title" content="Granada Student House 2 - Investasi Rukost Eksklusif">
+    <meta property="og:description" content="Hanya 5 menit dari gerbang IPB. Full furnished, Legalitas SHM. Anda beli, kami kelola!">
+    <meta property="og:image" content="photo_6077977687554198910_y.jpg">
+    <meta property="og:url" content="https://dokupropertindo.id">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-green: #1a4d2e; 
+            --gold-accent: #d4af37;    
+            --soft-white: #fdfdfd;
+            --text-dark: #2c3e50;
+            --transition-smooth: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #f9fbf9; color: var(--text-dark); scroll-behavior: smooth; overflow-x: hidden; line-height: 1.6; }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            backdrop-filter: blur(10px);
+        }
+        .logo-text { font-size: 1.4rem; font-weight: 700; color: var(--primary-green); letter-spacing: -0.5px; }
+        .logo-text span { color: var(--gold-accent); font-weight: 400; }
+
+        /* 1. Efek Berkedip & Besar untuk Alert Unit */
+        @keyframes smoothPulse {
+            0% { transform: scale(1); opacity: 1; box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4); }
+            50% { transform: scale(1.1); opacity: 0.9; box-shadow: 0 8px 25px rgba(231, 76, 60, 0.6); }
+            100% { transform: scale(1); opacity: 1; box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4); }
+        }
+        .limited-alert {
+            background: #e74c3c; 
+            color: white; 
+            padding: 10px 30px; 
+            border-radius: 50px; 
+            font-weight: 700; 
+            display: inline-block; 
+            margin-bottom: 25px; 
+            font-size: 1.15rem;
+            animation: smoothPulse 2.5s infinite ease-in-out;
+            letter-spacing: 0.5px;
+        }
+
+        .hero {
+            padding: 150px 10% 120px;
+            text-align: center;
+            background: linear-gradient(rgba(18, 50, 30, 0.82), rgba(18, 50, 30, 0.82)), url('WhatsApp Image 2026-02-16 at 16.22.40 (1).jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            clip-path: ellipse(160% 100% at 50% 0%);
+        }
+        .hero h2 { font-size: 3.2rem; margin-bottom: 25px; line-height: 1.2; text-shadow: 0 3px 15px rgba(0,0,0,0.4); font-weight: 700; }
+        .hero p { font-size: 1.3rem; opacity: 0.95; max-width: 850px; margin: 0 auto 40px; font-weight: 300; }
+
+        .container { padding: 80px 10%; }
+        
+        /* 2. Grid Simetris 2 Kolom 2 Baris */
+        .grid-layout { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px; 
+        }
+
+        .card-item {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(0,0,0,0.03);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+        }
+        .card-item:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(26, 77, 46, 0.12);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .img-box { overflow: hidden; position: relative; height: 280px; }
+        .img-box img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition-smooth); }
+        .card-item:hover .img-box img { transform: scale(1.08); }
+
+        .content-padding { padding: 35px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+        .price-tag { 
+            display: inline-block; 
+            background: var(--gold-accent); 
+            color: white; 
+            padding: 6px 18px; 
+            border-radius: 50px; 
+            font-weight: 600; 
+            margin-bottom: 20px; 
+            font-size: 0.9rem; 
+            align-self: flex-start;
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+        }
+        .card-item h3 { font-size: 1.6rem; color: var(--primary-green); margin-bottom: 15px; }
+        .card-item p { font-size: 1rem; color: #555; }
+
+        /* Auto Zoom Overlay */
+        #img-zoom-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.92);
+            display: none; justify-content: center; align-items: center; z-index: 10001; cursor: zoom-out;
+            backdrop-filter: blur(8px);
+        }
+        #img-zoom-overlay img { max-width: 85%; max-height: 85%; border-radius: 15px; transform: scale(0.7); transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1); border: 5px solid rgba(255,255,255,0.1); }
+        #img-zoom-overlay.active img { transform: scale(1); }
+
+        /* 3. Smoothy Floating WA */
+        .wa-floater {
+            position: fixed; bottom: 40px; right: 40px;
+            background: #25d366; color: white; width: 70px; height: 70px;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 12px 25px rgba(37, 211, 102, 0.4); z-index: 9999;
+            text-decoration: none; transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .wa-floater:hover { 
+            transform: scale(1.2) rotate(8deg); 
+            box-shadow: 0 18px 35px rgba(37, 211, 102, 0.5);
+            background: #20ba5a;
+        }
+
+        .tech-spec { background: #f0f7f1; padding: 100px 10%; border-radius: 60px; margin: 40px auto; width: 90%; border: 1px solid #e1ede2; }
+        .tech-spec h3 { text-align: center; color: var(--primary-green); margin-bottom: 50px; font-size: 2.2rem; font-weight: 700; }
+        
+        .spec-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .spec-list ul { list-style: none; background: white; padding: 30px; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.03); }
+        .spec-list li { margin-bottom: 15px; border-bottom: 1px solid #f0f0f0; padding-bottom: 8px; font-size: 1.05rem; }
+        .spec-list li strong { color: var(--primary-green); width: 140px; display: inline-block; }
+
+        .survey-section { background: #f4f8f5; padding: 100px 10%; }
+        .form-card { background: white; max-width: 800px; margin: 0 auto; border-radius: 35px; padding: 60px; box-shadow: 0 30px 60px rgba(0,0,0,0.08); border-top: 10px solid var(--primary-green); }
+        .form-card h3 { color: var(--primary-green); text-align: center; margin-bottom: 40px; font-size: 2rem; font-weight: 700; }
+        .form-group { margin-bottom: 25px; }
+        .form-group label { display: block; margin-bottom: 10px; font-weight: 600; color: #444; font-size: 0.95rem; }
+        .form-group input { width: 100%; padding: 16px 20px; border: 2px solid #edf2ef; border-radius: 15px; outline: none; transition: 0.3s; background: #fafafa; font-size: 1rem; }
+        .form-group input:focus { border-color: var(--primary-green); background: white; box-shadow: 0 0 10px rgba(26, 77, 46, 0.1); }
+        
+        .submit-btn { width: 100%; padding: 20px; background: var(--primary-green); color: white; border: none; border-radius: 15px; font-size: 1.2rem; font-weight: 700; cursor: pointer; transition: var(--transition-smooth); letter-spacing: 0.5px; }
+        .submit-btn:hover { background: #133a22; transform: translateY(-5px); box-shadow: 0 15px 30px rgba(26, 77, 46, 0.3); }
+
+        footer { background: #0f1a13; color: white; padding: 80px 10% 40px; text-align: center; }
+        .footer-logo { font-size: 1.8rem; font-weight: 700; margin-bottom: 15px; color: white; }
+        .footer-logo span { color: var(--gold-accent); }
+        .tagline { color: var(--gold-accent); font-style: italic; font-size: 1.1rem; display: block; margin-bottom: 40px; opacity: 0.9; }
+        .copyright { opacity: 0.4; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 30px; margin-top: 40px;}
+
+        @media (max-width: 992px) {
+            .hero h2 { font-size: 2.5rem; }
+            .grid-layout { grid-template-columns: 1fr; gap: 30px; }
+            .hero { padding: 100px 5% 80px; }
+            .form-card { padding: 40px 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-text">GRANADA <span>House Student 2</span></div>
+        <div style="font-size: 0.8rem; color: #888; text-transform: uppercase; font-weight: 600; letter-spacing: 1px;">Doku Propertindo.Id</div>
+    </header>
+
+    <section class="hero">
+        <div class="limited-alert">Hanya Tersisa 5 Unit Terakhir!</div>
+        <h2>Investasi Rukost Pintar di Jantung Kampus IPB</h2>
+        <p>Solusi investasi properti dengan pengelolaan profesional. Beli unitnya, kami carikan penyewanya. Nikmati <b>Passive Income</b> setiap bulan tanpa repot.</p>
+        <a href="#survey" class="submit-btn" style="text-decoration: none; display: inline-block; width: auto; padding: 18px 50px;">Amankan Unit Anda Sekarang</a>
+    </section>
+
+    <div class="container">
+        <div class="grid-layout">
+            <div class="card-item" onclick="openZoom(this.querySelector('img').src)">
+                <div class="img-box"><img src="site plane.jpeg" alt="Site Plan Granada House"></div>
+                <div class="content-padding">
+                    <span class="price-tag">Layout Kawasan</span>
+                    <h3>Site Plan Eksklusif</h3>
+                    <p>Lingkungan hijau yang tertata rapi di Dramaga. Hanya selangkah menuju pintu gerbang belakang Kampus IPB.</p>
+                </div>
+            </div>
+
+            <div class="card-item" onclick="openZoom(this.querySelector('img').src)">
+                <div class="img-box"><img src="WhatsApp Image 2026-02-16 at 16.22.43.jpeg" alt="Lokasi Strategis"></div>
+                <div class="content-padding">
+                    <span class="price-tag">8 Menit ke Kampus</span>
+                    <h3>Akses Fasilitas Publik</h3>
+                    <p>Lokasi emas dekat RS Medika, RS Karya Bakti, dan Terminal Bubulak. Magnet utama bagi para mahasiswa & penyewa.</p>
+                </div>
+            </div>
+
+            <div class="card-item" onclick="openZoom(this.querySelector('img').src)">
+                <div class="img-box"><img src="photo_6077977687554198910_y.jpg" alt="Eksterior Modern"></div>
+                <div class="content-padding">
+                    <span class="price-tag">Rp 1.1 Milyar</span>
+                    <h3>Konstruksi 2 Lantai</h3>
+                    <p>Legalitas SHM sudah pecah. Bangunan modern dengan 7 kamar kost fungsional yang siap mendatangkan cuan.</p>
+                </div>
+            </div>
+
+            <div class="card-item" onclick="openZoom(this.querySelector('img').src)">
+                <div class="img-box"><img src="WhatsApp Image 2026-02-16 at 16.22.41.jpeg" alt="Interior Furnished"></div>
+                <div class="content-padding">
+                    <span class="price-tag">Interior Premium</span>
+                    <h3>Unit Full Furnished</h3>
+                    <p>Sudah termasuk Kasur, Meja Belajar, AC, dan Lemari. Unit siap pakai dan siap huni tanpa tambahan biaya renovasi.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="tech-spec">
+        <h3>Detail Spesifikasi Bangunan</h3>
+        <div class="spec-list">
+            <ul>
+                <li><strong>Pondasi:</strong> Batu Kali + Footplat</li>
+                <li><strong>Struktur:</strong> Beton Bertulang</li>
+                <li><strong>Dinding:</strong> Hebel 10cm Fin. Cat</li>
+                <li><strong>Lantai:</strong> Homogenus Tile 60x60</li>
+            </ul>
+            <ul>
+                <li><strong>Sanitary:</strong> Closet Duduk ex. Toto</li>
+                <li><strong>Atap:</strong> Spandek Pasir Fin. Hitam</li>
+                <li><strong>Listrik:</strong> KWh 1300 Va</li>
+                <li><strong>Skema:</strong> DP 50% Cicil 12x</li>
+            </ul>
+        </div>
+        <p style="text-align: center; margin-top: 40px; font-weight: 600; color: var(--primary-green);">*Sistem: Anda Beli, Kami Bantu Kelola & Carikan Penyewanya!</p>
+    </section>
+
+    <section class="survey-section" id="survey">
+        <div class="form-card">
+            <h3>Jadwalkan Survey Lokasi</h3>
+            <form>
+                <div class="form-group"><label>Nama Lengkap Sesuai KTP</label><input type="text" placeholder="Masukkan nama Anda..." required></div>
+                <div class="form-group"><label>Nomor WhatsApp Aktif</label><input type="tel" placeholder="0812xxxxxx" required></div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group"><label>Rencana Tanggal Survey</label><input type="date" required></div>
+                    <div class="form-group"><label>Pilih Jam Survey</label><input type="time" required></div>
+                </div>
+                <button type="submit" class="submit-btn">KIRIM DATA & BOOKING JADWAL</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">GRANADA <span>House Student 2</span></div>
+        <span class="tagline">"Investasi Properti Aman, Masa Depan Nyaman"</span>
+        <div class="copyright">
+            &copy; 2026 Doku Propertindo.id - Granada House Student 2 Dramaga. Seluruh Hak Cipta Dilindungi.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/628156743843?text=Halo, Assalamu'alaikum%20Admin%2C%20saya%20tertarik%20dengan%20Granada%20House%20Student%202%20(Unit%20Sisa%205).%20Bisa%20dibantu%20informasi%20selengkapnya?" class="wa-floater" target="_blank">
+        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.187-2.59-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217s.231.001.332.005c.109.004.258-.041.404.311.145.352.492 1.203.535 1.289.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.101-.177.211-.077.382.1.171.444.733.953 1.185.656.581 1.209.761 1.382.847.173.087.275.072.376-.043.101-.116.434-.506.55-.68.116-.173.231-.145.39-.087.159.058 1.013.477 1.186.564s.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    </a>
+
+    <div id="img-zoom-overlay" onclick="closeZoom()">
+        <img id="zoomed-img" src="" alt="Zoom Image">
+    </div>
+
+    <script>
+        function openZoom(src) {
+            const overlay = document.getElementById('img-zoom-overlay');
+            const img = document.getElementById('zoomed-img');
+            img.src = src;
+            overlay.style.display = 'flex';
+            setTimeout(() => overlay.classList.add('active'), 10);
+        }
+        function closeZoom() {
+            const overlay = document.getElementById('img-zoom-overlay');
+            overlay.classList.remove('active');
+            setTimeout(() => overlay.style.display = 'none', 400);
+        }
+    </script>
+
+</body>
+</html>
